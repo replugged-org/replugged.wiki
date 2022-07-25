@@ -1,4 +1,6 @@
 # Installing Replugged
+:warning: Switching from Powercord to Replugged? Follow [these steps](#migrating-from-powercord) instead.
+
 ## Prerequisites
   1. `git` – https://git-scm.com/downloads
   2. `node` and `npm` (v10.0.0 or later; **LTS is recommended***) – https://nodejs.org
@@ -35,3 +37,17 @@ Here we will assume that you have correctly installed ‘Git’ and ‘Node’ a
 The following preview shows how to install Replugged on a Windows device. However, the installation process remains similar, if not the same on other platforms.
 
 ![video](https://cdn.discordapp.com/attachments/437423765006057472/777802088700706826/walkthrough.gif)
+
+# Migrating from Powercord
+Open your local powercord folder in terminal and run these commands:
+```
+git remote set-url origin https://github.com/replugged-org/replugged.git
+git fetch -p
+git checkout main
+npm i
+```
+Then reload Discord
+
+Open Discord settings and scroll down to the bottom. If it says "Replugged main" at the very bottom, you're good to go!
+
+Need help? Ask in our [Discord](https://discord.gg/3hmBrW72qd)
