@@ -34,7 +34,7 @@ To specify which branch of Discord (stable/PTB/development/canary - default is s
 ## Uninstallation
   1. Open a command prompt / terminal of your choice.
   2. Navigate to your existing Replugged installation (e.g. `cd replugged`).
-  3. Type `npm run unplug` (Linux users: you’ll need to run this command with `sudo`)
+  3. Type `npm run unplug` (Linux users: you’ll need to run this command with `sudo`). As with the `plug` command, you can specify the branch of Discord to unplug from.
   4. Completely “kill” your Discord client (right-click in the [System Tray](https://www.techopedia.com/definition/3439) -> “Quit Discord”).
   5. Start Discord back up and Replugged should no longer be injected.
 
