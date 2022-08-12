@@ -56,5 +56,6 @@ npm i
 Then reload Discord
 
 Open Discord settings go to "Updater". If it says "Replugged is up to date", you're good to go!
-# Need help?
+
+## Need help?
 Ask in our [Discord server](https://discord.gg/3hmBrW72qd)
