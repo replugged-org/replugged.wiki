@@ -41,9 +41,9 @@ To specify which branch of Discord (stable/PTB/development/canary - default is s
 > **IMPORTANT**: Make sure to do this **BEFORE** deleting Replugged's files, or else you’ll risk ending up with a corrupted Discord installation!
 
 ## Walkthrough
-The following preview shows how to install Replugged on a Windows device. However, the installation process remains similar, if not the same on other platforms.
+The following preview shows how to install Replugged on a Windows device. However, the installation process remains similar, if not the same, on other platforms.
 
-![video](https://cdn.discordapp.com/attachments/437423765006057472/777802088700706826/walkthrough.gif)
+![video](https://cdn.discordapp.com/attachments/1000955992068079716/1007650578471583845/asvxG1h.gif)
 
 ## Migrating from Powercord
 Open your local powercord folder in terminal and run these commands:
