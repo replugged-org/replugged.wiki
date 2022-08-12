@@ -1,5 +1,5 @@
 # Installing Replugged
-:warning: Switching from Powercord to Replugged? Follow [these steps](#migrating-from-powercord) instead.
+⚠️ Switching from Powercord to Replugged? Follow [these steps](#migrating-from-powercord) instead.
 
 ## Prerequisites
   1. `git` – https://git-scm.com/downloads
@@ -45,7 +45,7 @@ The following preview shows how to install Replugged on a Windows device. Howeve
 
 ![video](https://cdn.discordapp.com/attachments/437423765006057472/777802088700706826/walkthrough.gif)
 
-# Migrating from Powercord
+## Migrating from Powercord
 Open your local powercord folder in terminal and run these commands:
 ```
 git remote set-url origin https://github.com/replugged-org/replugged.git
