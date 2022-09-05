@@ -19,7 +19,7 @@ Here we will assume that you have correctly installed ‘Git’ and ‘Node’ a
   2. In chronological order, type each of these commands into the same command prompt / terminal opened in Step 1:
       1. `git clone https://github.com/replugged-org/replugged`
       2. `cd replugged`
-      3. `npm i`
+      3. `npm ci`
       4. `npm run plug` (Linux users: you’ll need to run this command with `sudo`)
   3. Completely “kill” your Discord client (right-click in the [System Tray](https://www.techopedia.com/definition/3439) -> “Quit Discord”).
   4. Start Discord back up, and Replugged should be injected!
@@ -51,7 +51,7 @@ Open your local powercord folder in terminal and run these commands:
 git remote set-url origin https://github.com/replugged-org/replugged.git
 git fetch -p
 git checkout main
-npm i
+npm ci
 ```
 Then reload Discord
 
