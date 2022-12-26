@@ -1,4 +1,4 @@
-### Locations
+## Locations
 
 Plugins and themes are stored in the `plugins/` and `themes/` folders respectively. These folders can be found at the following paths, depending on your operating system:
 
@@ -8,7 +8,7 @@ Plugins and themes are stored in the `plugins/` and `themes/` folders respective
 
 These folders are automatically created the first time you run Replugged.
 
-### Installing
+## Installing
 
 Using our [plugin template](https://github.com/replugged-org/plugin-template), running the build command will automatically install the plugin into the correct folder. In the future, Replugged will have a plugin/theme manager to make the process easier.
 
@@ -18,7 +18,7 @@ For now, plugins and themes are available as .asar files in #plugin-links and #t
 2. Drag the file into the appropriate folder (`plugins` or `themes`).
 3. Restart Discord.
 
-### Uninstalling
+## Uninstalling
 
 To uninstall a plugin or theme:
 
