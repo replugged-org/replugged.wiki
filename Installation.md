@@ -1,61 +1,28 @@
-# Installing Replugged
-⚠️ Switching from Powercord to Replugged? Follow [these steps](#migrating-from-powercord) instead.
+## Installing Replugged
 
-## Prerequisites
-  1. `git` – https://git-scm.com/downloads
-  2. `node` and `npm` (v10.0.0 or later; **LTS is recommended***) – https://nodejs.org
-  3. `Discord`
-     - macOS: https://discord.com/api/download?platform=osx
-     - Windows: https://discord.com/api/download?platform=win
-     - Linux (deb): https://discord.com/api/download?platform=linux
-     - Linux (tar.gz): https://discord.com/api/download?platform=linux&format=tar.gz
+### ⚠️ WARNING - Read this first! ⚠️
+Replugged is currently undergoing a rewrite. These instructions are for installing the rewritten version, which is in beta. However, this is **not intended for general use** yet and is **meant for developers only** to start writing plugins and themes. If you decide to use this, expect plenty of bugs and instability until the public release.
 
-> **Note**: You cannot have both Replugged and another client mod injected at the same time. If you have one installed, you must first uninstall it from your Discord installation before proceeding to installation.
+> **Note**
+> In the future, there will be a GUI installer for general users. For now, you will have to use the command line. If you're not sure how to use the command line, you should wait for the public release.
 
-## Installation
-Here we will assume that you have correctly installed ‘Git’ and ‘Node’ and are using ‘Discord’. It is also worth mentioning that if you are on Linux, we highly recommend that you leave Discord running while going through Steps 1 and 2.
+### Prerequisites
 
-  1. Open a command prompt / terminal of your choice (e.g. `CMD` if you’re on Windows, or `Terminal` if you’re using Linux / macOS) - Windows users: please do **NOT** select “Run as an Administrator” as Replugged will fail to inject if you do so.
-  2. In chronological order, type each of these commands into the same command prompt / terminal opened in Step 1:
-      1. `git clone https://github.com/replugged-org/replugged`
-      2. `cd replugged`
-      3. `npm ci`
-      4. `npm run plug` (Linux users: you’ll need to run this command with `sudo`)
-  3. Completely “kill” your Discord client (right-click in the [System Tray](https://www.techopedia.com/definition/3439) -> “Quit Discord”).
-  4. Start Discord back up, and Replugged should be injected!
+- [Git](https://git-scm.com)
+- [Node.js](https://nodejs.org)
+- [pnpm](https://pnpm.io): `npm i -g pnpm`
+- [Discord app](https://discord.com/download)
 
-To specify which branch of Discord (stable/PTB/development/canary - default is stable) you wish to use with Replugged, add the name of the branch to the end of the `plug` command:
+### Install
 
-- Stable: `npm run plug stable`
-- PTB: `npm run plug ptb`
-- Development: `npm run plug dev`
-- Canary: `npm run plug canary`
+1. Clone the repository: `git clone https://github.com/replugged-org/replugged` and `cd replugged`
+2. Install dependencies: `pnpm i`
+3. Build Replugged: `pnpm build`
+4. Plug into Discord: `pnpm run plug [stable|ptb|canary|development]`
+5. Fully quit Discord and restart it
 
-## Uninstallation
-  1. Open a command prompt / terminal of your choice.
-  2. Navigate to your existing Replugged installation (e.g. `cd replugged`).
-  3. Type `npm run unplug` (Linux users: you’ll need to run this command with `sudo`). As with the `plug` command, you can specify the branch of Discord to unplug from.
-  4. Completely “kill” your Discord client (right-click in the [System Tray](https://www.techopedia.com/definition/3439) -> “Quit Discord”).
-  5. Start Discord back up and Replugged should no longer be injected.
+You can verify it's installed by going into Discord settings and looking for the "Replugged" tab.
 
-> **IMPORTANT**: Make sure to do this **BEFORE** deleting Replugged's files, or else you’ll risk ending up with a corrupted Discord installation!
+### Uninstall
 
-## Walkthrough
-The following preview shows how to install Replugged on a Windows device. However, the installation process remains similar, if not the same, on other platforms.
-
-![demo](https://cdn.discordapp.com/attachments/1000955992068079716/1007652008142049321/guide.gif)
-
-## Migrating from Powercord
-Open your local powercord folder in terminal and run these commands:
-```
-git remote set-url origin https://github.com/replugged-org/replugged.git
-git fetch -p
-git checkout main
-npm ci
-```
-Then reload Discord
-
-Open Discord settings go to "Updater". If it says "Replugged is up to date", you're good to go!
-
-## Need help?
-Ask in our [Discord server](https://discord.gg/3hmBrW72qd)
+`pnpm run unplug [stable|ptb|canary|development]`
