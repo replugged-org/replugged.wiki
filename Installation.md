@@ -8,10 +8,10 @@ Replugged is currently undergoing a rewrite. These instructions are for installi
 
 ## Prerequisites
 
-- [Git](https://git-scm.com)
-- [Node.js](https://nodejs.org)
-- [pnpm](https://pnpm.io): `npm i -g pnpm`
-- [Discord app](https://discord.com/download)
+- Git
+- NodeJS
+- pnpm: `npm i -g pnpm`
+- Discord app
 
 ## Install
 
