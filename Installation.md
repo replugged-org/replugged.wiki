@@ -18,10 +18,13 @@ Replugged is currently undergoing a rewrite. These instructions are for installi
 1. Clone the repository: `git clone https://github.com/replugged-org/replugged` and `cd replugged`
 2. Install dependencies: `pnpm i`
 3. Build Replugged: `pnpm build`
-4. Plug into Discord: `pnpm run plug [stable|ptb|canary|development]`
-5. Fully quit Discord and restart it
+4. Fully quit Discord
+5. Plug into Discord: `pnpm run plug [stable|ptb|canary|development]`
+6. Reopen Discord
 
 You can verify it's installed by going into Discord settings and looking for the "Replugged" tab.
+
+Issues installing? Please reinstall Discord and try again.
 
 ## Uninstall
 
