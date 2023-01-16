@@ -3,8 +3,7 @@
 ## ⚠️ WARNING - Read this first! ⚠️
 Replugged is currently undergoing a rewrite. These instructions are for installing the rewritten version, which is in beta. However, this is **not intended for general use** yet and is **meant for developers only** to start writing plugins and themes. If you decide to use this, expect plenty of bugs and instability until the public release.
 
-> **Note**
-> In the future, there will be a GUI installer for general users. For now, you will have to use the command line. If you're not sure how to use the command line, you should wait for the public release.
+In the future, there will be a GUI installer for general users. For now, you will have to use the command line. **If you're not sure how to use the command line, you should wait for the public release.**
 
 ## Prerequisites
 
