@@ -16,14 +16,21 @@ In the future, there will be a GUI installer for general users. For now, you wil
 
 1. Clone the repository: `git clone https://github.com/replugged-org/replugged` and `cd replugged`
 2. Install dependencies: `pnpm i`
-3. Build Replugged: `pnpm build`
+3. Build Replugged: `pnpm run bundle`
 4. Fully quit Discord
-5. Plug into Discord: `pnpm run plug [stable|ptb|canary|development]`
+5. Plug into Discord: `pnpm run plug --production [stable|ptb|canary|development]`
 6. Reopen Discord
 
 You can verify it's installed by going into Discord settings and looking for the "Replugged" tab.
 
 Issues installing? Please reinstall Discord and try again.
+
+## Update
+1. Pull changes from GitHub
+2. Reinstall dependencies in case any have changed
+3. Fully quit Discord
+4. Re-plug into Discord: `pnpm run replug --production [stable|ptb|canary|development]`
+5. Reopen Discord
 
 ## Uninstall
 
