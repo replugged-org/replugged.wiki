@@ -26,11 +26,12 @@ You can verify it's installed by going into Discord settings and looking for the
 Issues installing? Please reinstall Discord and try again.
 
 ## Update
-1. Pull changes from GitHub
-2. Reinstall dependencies in case any have changed
-3. Fully quit Discord
-4. Re-plug into Discord: `pnpm run replug --production [stable|ptb|canary|development]`
-5. Reopen Discord
+1. Pull changes: `git pull`
+2. Reinstall dependencies in case any have changed: `pnpm i`
+3. Build Replugged: `pnpm run bundle`
+4. Fully quit Discord
+5. Re-plug into Discord: `pnpm run replug --production [stable|ptb|canary|development]`
+6. Reopen Discord
 
 ## Uninstall
 
